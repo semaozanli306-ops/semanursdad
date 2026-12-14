@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEDİCARE Hastanesi</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;color:#243747;background:#fff;line-height:1.6}
+header{background:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #0001}
+.logo{font-size:25px;font-weight:bold;color:#087f9d}
+.logo span{color:#263d55}
+nav a{color:#34495e;text-decoration:none;margin:0 10px;font-size:14px}
+nav a:hover{color:#0786a5}
+.hero{min-height:540px;background:linear-gradient(90deg,#073c58ed,#087f9d88),url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=1600') center/cover;display:flex;align-items:center;padding:70px 9%;color:white}
+.hero div{max-width:650px}
+.hero h1{font-size:48px;line-height:1.2;margin:15px 0}
+.hero p{font-size:18px;margin-bottom:25px}
+.btn{display:inline-block;background:#08a1bd;color:white;padding:13px 25px;border-radius:7px;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn:hover{background:#087f9d}
+section{padding:75px 8%}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:32px;color:#123f5b}
+.section-title p{color:#788995}
+.features,.departments,.doctors,.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{padding:28px;background:#f5fafc;border-radius:12px;text-align:center;box-shadow:0 3px 12px #00000009}
+.card h3{color:#087f9d;margin:12px 0}
+.icon{font-size:38px}
+.about{background:#f1f8fb;display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about img{width:100%;border-radius:15px}
+.about h2{font-size:32px;color:#123f5b;margin-bottom:15px}
+.about p{margin-bottom:15px;color:#647582}
+.departments .card{background:white;border:1px solid #e5edf1}
+.doctors .card{background:white;border:1px solid #e5edf1}
+.doctors img{width:110px;height:110px;border-radius:50%;object-fit:cover}
+.stats{background:#087f9d;color:white;text-align:center}
+.stats h2{font-size:35px}
+.appointment{background:#f1f8fb}
+form{max-width:650px;margin:auto;background:white;padding:30px;border-radius:12px;box-shadow:0 4px 20px #0001}
+input,select,textarea{width:100%;padding:13px;margin:8px 0 17px;border:1px solid #d8e2e8;border-radius:6px;font-size:15px}
+label{font-weight:bold;font-size:14px}
+textarea{height:100px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+footer{background:#12384e;color:white;text-align:center;padding:35px}
+footer p{color:#c3d4df;margin-top:8px}
+@media(max-width:750px){
+header{flex-direction:column;gap:12px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+nav a{margin:3px}
+.hero h1{font-size:35px}
+.about,.contact{grid-template-columns:1fr}
+section{padding:50px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">✚ MEDİCARE <span>HASTANESİ</span></div>
+<nav>
+<a href="#anasayfa">Ana Sayfa</a>
+<a href="#hakkimizda">Hakkımızda</a>
+<a href="#bolumler">Bölümler</a>
+<a href="#doktorlar">Doktorlarımız</a>
+<a href="#randevu">Randevu</a>
+<a href="#iletisim">İletişim</a>
+</nav>
+</header>
+
+<div class="hero" id="anasayfa">
+<div>
+<h1>Sağlığınız Bizim Önceliğimiz</h1>
+<p>Modern teknolojimiz, uzman doktor kadromuz ve hasta odaklı hizmet anlayışımızla sağlığınız için yanınızdayız.</p>
+<a class="btn" href="#randevu">Online Randevu Al</a>
+</div>
+</div>
+
+<section>
+<div class="section-title">
+<h2>Neden MEDİCARE?</h2>
+<p>Sağlığınız için güvenilir ve kaliteli sağlık hizmeti.</p>
+</div>
+<div class="features">
+<div class="card"><div class="icon">👨‍⚕️</div><h3>Uzman Doktorlar</h3><p>Alanında deneyimli sağlık profesyonelleri.</p></div>
+<div class="card"><div class="icon">🏥</div><h3>Modern Hastane</h3><p>Gelişmiş tıbbi altyapı ve konforlu ortam.</p></div>
+<div class="card"><div class="icon">❤️</div><h3>Hasta Odaklılık</h3><p>Her hastamıza özel ve özenli yaklaşım.</p></div>
+<div class="card"><div class="icon">🕒</div><h3>7/24 Hizmet</h3><p>Acil sağlık hizmetleri için kesintisiz destek.</p></div>
+</div>
+</section>
+
+<section class="about" id="hakkimizda">
+<div>
+<h2>Hakkımızda</h2>
+<p>MEDİCARE Hastanesi olarak insan sağlığını en değerli önceliğimiz kabul ediyoruz.</p>
+<p>Modern tıbbi teknolojilerimiz, uzman sağlık ekibimiz ve kaliteli hizmet anlayışımızla hastalarımıza güvenilir sağlık hizmeti sunmayı hedefliyoruz.</p>
+<p>Amacımız yalnızca hastalıkları tedavi etmek değil, sağlıklı yaşamın korunmasına da katkıda bulunmaktır.</p>
+<a href="#iletisim" class="btn">Bize Ulaşın</a>
+</div>
+<img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=900" alt="Modern hastane">
+</section>
+
+<section id="bolumler">
+<div class="section-title">
+<h2>Tıbbi Bölümlerimiz</h2>
+<p>Sağlığınız için farklı uzmanlık alanlarında hizmet.</p>
+</div>
+<div class="departments">
+<div class="card"><div class="icon">❤️</div><h3>Kardiyoloji</h3><p>Kalp ve damar sağlığı.</p></div>
+<div class="card"><div class="icon">🧠</div><h3>Nöroloji</h3><p>Beyin ve sinir sistemi hastalıkları.</p></div>
+<div class="card"><div class="icon">🦴</div><h3>Ortopedi</h3><p>Kemik ve eklem sağlığı.</p></div>
+<div class="card"><div class="icon">👶</div><h3>Çocuk Sağlığı</h3><p>Bebek ve çocuk sağlığı.</p></div>
+<div class="card"><div class="icon">👩</div><h3>Kadın Hastalıkları</h3><p>Kadın sağlığı ve doğum.</p></div>
+<div class="card"><div class="icon">🩺</div><h3>Dahiliye</h3><p>İç hastalıkları ve genel sağlık.</p></div>
+<div class="card"><div class="icon">🦷</div><h3>Diş Sağlığı</h3><p>Ağız ve diş sağlığı.</p></div>
+<div class="card"><div class="icon">👁️</div><h3>Göz Hastalıkları</h3><p>Göz muayenesi ve tedavisi.</p></div>
+</div>
+</section>
+
+<div class="stats">
+<div><h2>7/24</h2><p>Kesintisiz Hizmet</p></div>
+<div><h2>8+</h2><p>Tıbbi Bölüm</p></div>
+<div><h2>100%</h2><p>Hasta Odaklı Yaklaşım</p></div>
+</div>
+
+<section id="doktorlar">
+<div class="section-title">
+<h2>Doktorlarımız</h2>
+<p>Uzman sağlık kadromuzla tanışın.</p>
+</div>
+<div class="doctors">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=300" alt="Doktor">
+<h3>Dr. Ahmet Yılmaz</h3><p>Kardiyoloji Uzmanı</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=300" alt="Doktor">
+<h3>Dr. Elif Demir</h3><p>Çocuk Sağlığı Uzmanı</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=300" alt="Doktor">
+<h3>Dr. Mehmet Kaya</h3><p>Nöroloji Uzmanı</p>
+</div>
+</div>
+</section>
+
+<section class="appointment" id="randevu">
+<div class="section-title">
+<h2>Online Randevu Talebi</h2>
+<p>Randevu talebinizi bize iletin.</p>
+</div>
+<form id="appointmentForm">
+<label>Adınız Soyadınız</label>
+<input type="text" placeholder="Adınız Soyadınız" required>
+<label>Telefon Numaranız</label>
+<input type="tel" placeholder="05XX XXX XX XX" required>
+<label>E-posta Adresiniz</label>
+<input type="email" placeholder="ornek@email.com" required>
+<label>Bölüm Seçiniz</label>
+<select required>
+<option value="">Bölüm seçiniz</option>
+<option>Kardiyoloji</option>
+<option>Nöroloji</option>
+<option>Ortopedi</option>
+<option>Çocuk Sağlığı</option>
+<option>Kadın Hastalıkları</option>
+<option>Dahiliye</option>
+<option>Diş Sağlığı</option>
+<option>Göz Hastalıkları</option>
+</select>
+<label>Talep Edilen Tarih</label>
+<input type="date" required>
+<label>Mesajınız</label>
+<textarea placeholder="Eklemek istediğiniz bilgiler..."></textarea>
+<button class="btn" type="submit">Randevu Talebi Gönder</button>
+<p id="message" style="margin-top:15px;color:#087f9d"></p>
+</form>
+</section>
+
+<section id="iletisim">
+<div class="section-title">
+<h2>İletişim</h2>
+<p>Bizimle iletişime geçin.</p>
+</div>
+<div class="contact">
+<div>
+<h3>MEDİCARE Hastanesi</h3>
+<p>📍 Adres: Hastane adresi buraya eklenecek.</p>
+<p>☎ Telefon: 0 (212) 000 00 00</p>
+<p>✉ E-posta: info@medicare.com</p>
+<p>🕒 Acil servis: 7/24</p>
+</div>
+<div class="card">
+<h3>Hasta Hizmetleri</h3>
+<p>Hasta hakları</p>
+<p>Ziyaretçi kuralları</p>
+<p>Sıkça sorulan sorular</p>
+<p>Sağlık rehberi</p>
+<p>Hasta ve yakınları bilgilendirme</p>
+</div>
+</div>
+</section>
+
+<footer>
+<h2>✚ MEDİCARE HASTANESİ</h2>
+<p>Sağlığınız bizim için değerli.</p>
+<p>© 2026 MEDİCARE Hastanesi. Tüm hakları saklıdır.</p>
+</footer>
+
+<script>
+document.getElementById('appointmentForm').addEventListener('submit',function(e){
+e.preventDefault();
+document.getElementById('message').textContent='Talep formu örnek olarak dolduruldu. Gerçek randevu için hastane ile iletişime geçiniz.';
+});
+</script>
+</body>
+</html>
